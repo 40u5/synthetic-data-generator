@@ -88,9 +88,11 @@ pytest                                # 51 tests — fast unit + DB integration
 
 ## Documentation
 
+- [`docs/demo.md`](docs/demo.md) — end-to-end transcript on a 1K-customer / 170K-txn dataset
 - [`docs/architecture.md`](docs/architecture.md) — components, data flow, deployment
 - [`docs/threat_model.md`](docs/threat_model.md) — masking choices and why each one is safe
 - [`docs/data_model.md`](docs/data_model.md) — table-by-table schema reference
+- [`docs/distributions.md`](docs/distributions.md) — what the synthetic data actually looks like (with plots)
 
 ---
 
